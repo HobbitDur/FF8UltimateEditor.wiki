@@ -1,4 +1,3 @@
-# General info
 Wiki will be updated, for the moment here the info:
 
 ## Header
